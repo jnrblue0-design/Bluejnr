@@ -1,0 +1,2 @@
+# Bluejnr
+World cup details 
